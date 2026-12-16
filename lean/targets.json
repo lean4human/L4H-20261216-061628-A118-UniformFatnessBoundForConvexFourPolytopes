@@ -12,20 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "aa11e24e0c0e14e5234ca7b1ca701ca46ec83671789969c193ba1b280f5fc336",
-      "source": {
-        "revision": "651ffa2e146a989808d130067211e648291d3afb",
-        "path": "README.md",
-        "sha256": "9068e1cdc182696ea444aae74c6f6becd0669c1d8986bf61986cccee75d442f5",
-        "authors": [
-          "David Eppstein",
-          "Greg Kuperberg",
-          "Günter M. Ziegler"
-        ],
-        "locator": "Open Problem Garden, node 316, Question, uniform bound",
-        "prior_credit": "David Eppstein, Greg Kuperberg and Günter M. Ziegler introduce this ratio and ask the question in the abstract of their 2002 paper. Open Problem Garden records the same question in 2007."
-      },
       "reading": {
         "en": {
           "statement": "Is there a constant $c$ such that every convex four-polytope satisfies $f_1+f_2\\le c(f_0+f_3)$, where $f_i$ counts its faces of dimension $i$?",
@@ -37,7 +23,45 @@
           "title": "凸四维多胞体的肥度是否有界？",
           "value": "若答案肯定，所有凸四维多胞体的边数与二维面数之和，都受顶点数与三维面数之和的统一线性上界控制。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The four-simplex has ratio two. The vertex and facet counts are positive even here.",
+        "correspondence": {
+          "conclusion": "A single natural number bounds the sum ratio for all hulls.",
+          "correspondence": "The denominator is positive. Clear it and replace any real upper bound by a nonnegative integer ceiling. Conversely an integer bound is a real bound.",
+          "definitions": "A face is represented by the full subset of generators on a supporting plane. Every proper face of a polytope is exposed. Its generators span that face by convex combinations, so distinct faces give distinct subsets even with redundant generators. The dimension is the dimension of the span of differences. Filtering the powerset selects each supporting trace of the requested dimension once.",
+          "hypotheses": "The dimension test excludes lower dimensional hulls.",
+          "reviewer": "site-review-KJt1SPr_4lBexKKixLQrNAcEubdqa-Gkrhl2Tw9dCRQ",
+          "scope": "The ratio is unshifted and restricted to convex polytopes.",
+          "source_statement": "Is there a constant $c$ such that every convex four-polytope satisfies $f_1+f_2\\le c(f_0+f_3)$, where $f_i$ counts its faces of dimension $i$?"
+        },
+        "dependencies": "Finite powersets and real affine dimension. No sphere realization is assumed.",
+        "domains": "Finite generators in real four-space with full affine dimension.",
+        "evidence": {
+          "audit_sha256": "13fe85b55a31985614b3412befad893434fd8ef7346a541d984b8785be5c0e2c",
+          "owner_pull_request": 1,
+          "proposal_sha256": "483ace7e8b9d75cd2869995bcafbe0d494dac69b82b8bc640e3f1f6a94659f1f"
+        },
+        "nonvacuity": "The origin and four coordinate vectors span such a simplex.",
+        "preparer": "site-publication-651ffa2e146a989808d130067211e648291d3afb",
+        "reviewer": "site-review-KJt1SPr_4lBexKKixLQrNAcEubdqa-Gkrhl2Tw9dCRQ",
+        "source_sha256": "9068e1cdc182696ea444aae74c6f6becd0669c1d8986bf61986cccee75d442f5",
+        "target_digest": "aa11e24e0c0e14e5234ca7b1ca701ca46ec83671789969c193ba1b280f5fc336"
+      },
+      "source": {
+        "authors": [
+          "David Eppstein",
+          "Greg Kuperberg",
+          "Günter M. Ziegler"
+        ],
+        "locator": "Open Problem Garden, node 316, Question, uniform bound",
+        "path": "README.md",
+        "prior_credit": "David Eppstein, Greg Kuperberg and Günter M. Ziegler introduce this ratio and ask the question in the abstract of their 2002 paper. Open Problem Garden records the same question in 2007.",
+        "revision": "651ffa2e146a989808d130067211e648291d3afb",
+        "sha256": "9068e1cdc182696ea444aae74c6f6becd0669c1d8986bf61986cccee75d442f5"
+      },
+      "state": "ready",
+      "target_digest": "aa11e24e0c0e14e5234ca7b1ca701ca46ec83671789969c193ba1b280f5fc336"
     }
   }
 }
