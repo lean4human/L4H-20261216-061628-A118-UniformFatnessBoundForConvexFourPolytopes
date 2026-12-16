@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The four simplex has five vertices and five facets, so the ratio is defined.",
+      "clause": "dimension",
+      "conclusion": "The original abstract in math/0204007v3 asks about convex four dimensional polytopes and the unshifted quotient.",
+      "definitions": "Affine direction rank four selects full dimensional hulls.",
+      "dependencies": "A positive denominator permits multiplication and rounding up the constant.",
+      "hypotheses": "Full affine rank excludes empty or lower dimensional examples.",
+      "nonvacuity": "Five affinely independent points generate a full four dimensional simplex.",
+      "quantifiers": "Every finite generating set is tested with one common bound.",
+      "scope_and_credit": "The abstract of math/0204007v3 poses this exact unshifted question.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The four simplex has five vertices and five facets, so the ratio is defined.",
+      "clause": "faces",
+      "conclusion": "The original abstract in math/0204007v3 asks about convex four dimensional polytopes and the unshifted quotient.",
+      "definitions": "Every supporting equality is intersected with the generator set.",
+      "dependencies": "A positive denominator permits multiplication and rounding up the constant.",
+      "hypotheses": "Full affine rank excludes empty or lower dimensional examples.",
+      "nonvacuity": "Five affinely independent points generate a full four dimensional simplex.",
+      "quantifiers": "Every finite generating set is tested with one common bound.",
+      "scope_and_credit": "The abstract of math/0204007v3 poses this exact unshifted question.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The four simplex has five vertices and five facets, so the ratio is defined.",
+      "clause": "constant",
+      "conclusion": "The original abstract in math/0204007v3 asks about convex four dimensional polytopes and the unshifted quotient.",
+      "definitions": "One natural constant precedes every generating set.",
+      "dependencies": "A positive denominator permits multiplication and rounding up the constant.",
+      "hypotheses": "Full affine rank excludes empty or lower dimensional examples.",
+      "nonvacuity": "Five affinely independent points generate a full four dimensional simplex.",
+      "quantifiers": "Every finite generating set is tested with one common bound.",
+      "scope_and_credit": "The abstract of math/0204007v3 poses this exact unshifted question.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The four simplex has five vertices and five facets, so the ratio is defined.",
+      "clause": "ratio",
+      "conclusion": "The original abstract in math/0204007v3 asks about convex four dimensional polytopes and the unshifted quotient.",
+      "definitions": "Multiplication by the positive denominator preserves the inequality.",
+      "dependencies": "A positive denominator permits multiplication and rounding up the constant.",
+      "hypotheses": "Full affine rank excludes empty or lower dimensional examples.",
+      "nonvacuity": "Five affinely independent points generate a full four dimensional simplex.",
+      "quantifiers": "Every finite generating set is tested with one common bound.",
+      "scope_and_credit": "The abstract of math/0204007v3 poses this exact unshifted question.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "483ace7e8b9d75cd2869995bcafbe0d494dac69b82b8bc640e3f1f6a94659f1f",
+  "repository": "lean4human/L4H-20261216-061628-A118-UniformFatnessBoundForConvexFourPolytopes",
+  "reviewer_operation": "site-review-KJt1SPr_4lBexKKixLQrNAcEubdqa-Gkrhl2Tw9dCRQ",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The original abstract in math/0204007v3 asks about convex four dimensional polytopes and the unshifted quotient. A result about spheres without convex realizations does not resolve that question. Full affine dimension excludes degeneracy.",
+  "source_digest": "9068e1cdc182696ea444aae74c6f6becd0669c1d8986bf61986cccee75d442f5",
+  "target_id": "proposition"
+}
