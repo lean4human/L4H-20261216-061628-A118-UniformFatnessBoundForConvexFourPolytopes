@@ -1,0 +1,95 @@
+{
+  "clauses": [
+    {
+      "excerpt": "convex 4-polytope",
+      "id": "dimension",
+      "lean_fragment": "∀ S : Finset Point316, dim316 S = 4",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "number of faces",
+      "id": "faces",
+      "lean_fragment": "S.powerset.filter fun T => exposed316 S T ∧ dim316 T = k",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "fixed constant",
+      "id": "constant",
+      "lean_fragment": "∃ C : ℕ",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "(f_1 + f_2)/(f_0 + f_3)",
+      "id": "ratio",
+      "lean_fragment": "f316 S 1 + f316 S 2 ≤ C * (f316 S 0 + f316 S 3)",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-651ffa2e146a989808d130067211e648291d3afb",
+  "reading": {
+    "en": {
+      "contribution": "A positive answer would bound the combined middle face counts linearly in the combined outer counts for every convex four-polytope.",
+      "credit": "David Eppstein, Greg Kuperberg and Günter M. Ziegler introduce this ratio and ask the question in the abstract of their 2002 paper. Open Problem Garden records the same question in 2007.",
+      "motivation": "Strongly regular cell decompositions of the three-sphere can have arbitrarily large fatness. Can convex realization prevent that growth?",
+      "statement": "Is there a constant $c$ such that every convex four-polytope satisfies $f_1+f_2\\le c(f_0+f_3)$, where $f_i$ counts its faces of dimension $i$?",
+      "title": "Is the fatness of convex four-polytopes bounded?"
+    },
+    "zh": {
+      "contribution": "若答案肯定，所有凸四维多胞体的边数与二维面数之和，都受顶点数与三维面数之和的统一线性上界控制。",
+      "credit": "David Eppstein、Greg Kuperberg 和 Günter M. Ziegler 在 2002 年论文的摘要中引入此比值并提出这一问题。Open Problem Garden 于 2007 年收录了相同的表述。",
+      "motivation": "三维球面的强正则胞腔分解可以有任意大的肥度。凸可实现性会限制这种增长吗？",
+      "statement": "是否存在常数 $c$，使每个凸四维多胞体都满足 $f_1+f_2\\le c(f_0+f_3)$？这里 $f_i$ 表示 $i$ 维面的个数。",
+      "title": "凸四维多胞体的肥度是否有界？"
+    }
+  },
+  "repository": "lean4human/L4H-20261216-061628-A118-UniformFatnessBoundForConvexFourPolytopes",
+  "review_scope": {
+    "boundary_cases": "The four-simplex has ratio two. The vertex and facet counts are positive even here.",
+    "correspondence": {
+      "conclusion": "A single natural number bounds the sum ratio for all hulls.",
+      "correspondence": "The denominator is positive. Clear it and replace any real upper bound by a nonnegative integer ceiling. Conversely an integer bound is a real bound.",
+      "definitions": "A face is represented by the full subset of generators on a supporting plane. Every proper face of a polytope is exposed. Its generators span that face by convex combinations, so distinct faces give distinct subsets even with redundant generators. The dimension is the dimension of the span of differences. Filtering the powerset selects each supporting trace of the requested dimension once.",
+      "hypotheses": "The dimension test excludes lower dimensional hulls.",
+      "reviewer": "site-review-KJt1SPr_4lBexKKixLQrNAcEubdqa-Gkrhl2Tw9dCRQ",
+      "scope": "The ratio is unshifted and restricted to convex polytopes.",
+      "source_statement": "Is there a constant $c$ such that every convex four-polytope satisfies $f_1+f_2\\le c(f_0+f_3)$, where $f_i$ counts its faces of dimension $i$?"
+    },
+    "dependencies": "Finite powersets and real affine dimension. No sphere realization is assumed.",
+    "domains": "Finite generators in real four-space with full affine dimension.",
+    "nonvacuity": "The origin and four coordinate vectors span such a simplex.",
+    "preparer": "site-publication-651ffa2e146a989808d130067211e648291d3afb",
+    "reviewer": "site-review-KJt1SPr_4lBexKKixLQrNAcEubdqa-Gkrhl2Tw9dCRQ",
+    "source_sha256": "9068e1cdc182696ea444aae74c6f6becd0669c1d8986bf61986cccee75d442f5",
+    "target_digest": "aa11e24e0c0e14e5234ca7b1ca701ca46ec83671789969c193ba1b280f5fc336"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "David Eppstein",
+      "Greg Kuperberg",
+      "Günter M. Ziegler"
+    ],
+    "locator": "Open Problem Garden, node 316, Question, uniform bound",
+    "path": "README.md",
+    "prior_credit": "David Eppstein, Greg Kuperberg and Günter M. Ziegler introduce this ratio and ask the question in the abstract of their 2002 paper. Open Problem Garden records the same question in 2007.",
+    "revision": "651ffa2e146a989808d130067211e648291d3afb",
+    "sha256": "9068e1cdc182696ea444aae74c6f6becd0669c1d8986bf61986cccee75d442f5"
+  },
+  "source_digest": "9068e1cdc182696ea444aae74c6f6becd0669c1d8986bf61986cccee75d442f5",
+  "sources": {
+    "README.md": {
+      "sha256": "9068e1cdc182696ea444aae74c6f6becd0669c1d8986bf61986cccee75d442f5"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Basic.Real.Basic\nimport Mathlib.Data.Finset.Powerset\nimport Mathlib.LinearAlgebra.AffineSpace.AffineSubspace.Defs\nimport Mathlib.LinearAlgebra.Dimension.Finrank\n\nabbrev Point316 := Fin 4 → ℝ\n\nnoncomputable def dim316 (S : Finset Point316) : ℕ :=\n  Module.finrank ℝ (vectorSpan ℝ (S : Set Point316))\n\ndef exposed316 (S T : Finset Point316) : Prop :=\n  T.Nonempty ∧ ∃ L : Point316 →ₗ[ℝ] ℝ, ∃ a : ℝ,\n    (∀ x ∈ S, L x ≤ a) ∧ ∀ x ∈ S, (x ∈ T ↔ L x = a)\n\nnoncomputable def f316 (S : Finset Point316) (k : ℕ) : ℕ := by\n  classical\n  exact (S.powerset.filter fun T => exposed316 S T ∧ dim316 T = k).card\n\ndef wishpool_target_prop : Prop :=\n  ∃ C : ℕ, ∀ S : Finset Point316, dim316 S = 4 →\n    f316 S 1 + f316 S 2 ≤ C * (f316 S 0 + f316 S 3)",
+    "state": "preparing",
+    "target_digest": "aa11e24e0c0e14e5234ca7b1ca701ca46ec83671789969c193ba1b280f5fc336"
+  },
+  "target_id": "proposition"
+}
