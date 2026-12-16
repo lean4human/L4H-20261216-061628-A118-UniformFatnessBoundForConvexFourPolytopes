@@ -9,5 +9,35 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-061628-A118-UniformFatnessBoundForConvexFourPolytopes",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "aa11e24e0c0e14e5234ca7b1ca701ca46ec83671789969c193ba1b280f5fc336",
+      "source": {
+        "revision": "651ffa2e146a989808d130067211e648291d3afb",
+        "path": "README.md",
+        "sha256": "9068e1cdc182696ea444aae74c6f6becd0669c1d8986bf61986cccee75d442f5",
+        "authors": [
+          "David Eppstein",
+          "Greg Kuperberg",
+          "Günter M. Ziegler"
+        ],
+        "locator": "Open Problem Garden, node 316, Question, uniform bound",
+        "prior_credit": "David Eppstein, Greg Kuperberg and Günter M. Ziegler introduce this ratio and ask the question in the abstract of their 2002 paper. Open Problem Garden records the same question in 2007."
+      },
+      "reading": {
+        "en": {
+          "statement": "Is there a constant $c$ such that every convex four-polytope satisfies $f_1+f_2\\le c(f_0+f_3)$, where $f_i$ counts its faces of dimension $i$?",
+          "title": "Is the fatness of convex four-polytopes bounded?",
+          "value": "A positive answer would bound the combined middle face counts linearly in the combined outer counts for every convex four-polytope."
+        },
+        "zh": {
+          "statement": "是否存在常数 $c$，使每个凸四维多胞体都满足 $f_1+f_2\\le c(f_0+f_3)$？这里 $f_i$ 表示 $i$ 维面的个数。",
+          "title": "凸四维多胞体的肥度是否有界？",
+          "value": "若答案肯定，所有凸四维多胞体的边数与二维面数之和，都受顶点数与三维面数之和的统一线性上界控制。"
+        }
+      }
+    }
+  }
 }
